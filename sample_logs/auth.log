@@ -1,0 +1,218 @@
+Mar  3 01:15:00 web01 sshd[1159]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  3 02:14:08 web01 sshd[1487]: Failed password for root from 203.0.113.45 port 50343 ssh2
+Mar  3 02:14:16 web01 sshd[1488]: Failed password for root from 203.0.113.45 port 39656 ssh2
+Mar  3 02:14:21 web01 sshd[1492]: Failed password for root from 203.0.113.45 port 46046 ssh2
+Mar  3 02:14:27 web01 sshd[1496]: Failed password for root from 203.0.113.45 port 59846 ssh2
+Mar  3 02:14:35 web01 sshd[1500]: Failed password for root from 203.0.113.45 port 55164 ssh2
+Mar  3 02:14:46 web01 sshd[1502]: Failed password for root from 203.0.113.45 port 45989 ssh2
+Mar  3 02:14:51 web01 sshd[1509]: Failed password for root from 203.0.113.45 port 36985 ssh2
+Mar  3 02:15:02 web01 sshd[1511]: Failed password for root from 203.0.113.45 port 44341 ssh2
+Mar  3 02:15:14 web01 sshd[1516]: Failed password for root from 203.0.113.45 port 33291 ssh2
+Mar  3 02:15:22 web01 sshd[1520]: Failed password for root from 203.0.113.45 port 37953 ssh2
+Mar  3 02:15:29 web01 sshd[1526]: Failed password for root from 203.0.113.45 port 60450 ssh2
+Mar  3 02:15:39 web01 sshd[1531]: Failed password for root from 203.0.113.45 port 59004 ssh2
+Mar  3 02:15:50 web01 sshd[1533]: Failed password for root from 203.0.113.45 port 59223 ssh2
+Mar  3 02:16:02 web01 sshd[1536]: Failed password for root from 203.0.113.45 port 59495 ssh2
+Mar  3 02:16:10 web01 sshd[1543]: Failed password for root from 203.0.113.45 port 48173 ssh2
+Mar  3 02:16:22 web01 sshd[1546]: Failed password for root from 203.0.113.45 port 45679 ssh2
+Mar  3 02:16:34 web01 sshd[1552]: Failed password for root from 203.0.113.45 port 35077 ssh2
+Mar  3 02:16:43 web01 sshd[1555]: Failed password for root from 203.0.113.45 port 45367 ssh2
+Mar  3 02:16:53 web01 sshd[1560]: Failed password for root from 203.0.113.45 port 50952 ssh2
+Mar  3 02:16:59 web01 sshd[1562]: Failed password for root from 203.0.113.45 port 39068 ssh2
+Mar  3 02:17:07 web01 sshd[1568]: Failed password for root from 203.0.113.45 port 55102 ssh2
+Mar  3 02:17:14 web01 sshd[1569]: Failed password for root from 203.0.113.45 port 44021 ssh2
+Mar  3 02:17:25 web01 sshd[1572]: Failed password for root from 203.0.113.45 port 56712 ssh2
+Mar  3 02:17:37 web01 sshd[1573]: Failed password for root from 203.0.113.45 port 57248 ssh2
+Mar  3 02:17:45 web01 sshd[1577]: Failed password for root from 203.0.113.45 port 57534 ssh2
+Mar  3 02:17:50 web01 sshd[1581]: Failed password for root from 203.0.113.45 port 54928 ssh2
+Mar  3 02:17:55 web01 sshd[1584]: Failed password for root from 203.0.113.45 port 53052 ssh2
+Mar  3 02:18:06 web01 sshd[1589]: Failed password for root from 203.0.113.45 port 57460 ssh2
+Mar  3 02:18:14 web01 sshd[1591]: Failed password for root from 203.0.113.45 port 61996 ssh2
+Mar  3 02:18:23 web01 sshd[1595]: Failed password for root from 203.0.113.45 port 58562 ssh2
+Mar  3 02:18:28 web01 sshd[1598]: Failed password for root from 203.0.113.45 port 55484 ssh2
+Mar  3 02:18:39 web01 sshd[1605]: Failed password for root from 203.0.113.45 port 40816 ssh2
+Mar  3 02:18:51 web01 sshd[1610]: Failed password for root from 203.0.113.45 port 38364 ssh2
+Mar  3 02:18:56 web01 sshd[1615]: Failed password for root from 203.0.113.45 port 55822 ssh2
+Mar  3 02:19:01 web01 sshd[1621]: Failed password for root from 203.0.113.45 port 35501 ssh2
+Mar  3 02:19:12 web01 sshd[1628]: Failed password for root from 203.0.113.45 port 38893 ssh2
+Mar  3 02:19:24 web01 sshd[1629]: Failed password for root from 203.0.113.45 port 41909 ssh2
+Mar  3 02:19:33 web01 sshd[1632]: Failed password for root from 203.0.113.45 port 54844 ssh2
+Mar  3 02:19:41 web01 sshd[1635]: Failed password for root from 203.0.113.45 port 59799 ssh2
+Mar  3 02:19:51 web01 sshd[1638]: Failed password for root from 203.0.113.45 port 54846 ssh2
+Mar  3 08:01:05 web01 sshd[1015]: Accepted publickey for alice from 10.0.4.35 port 43031 ssh2
+Mar  3 08:01:05 web01 sshd[1021]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  3 08:46:29 web01 sshd[1045]: Accepted password for jmartinez from 10.0.4.21 port 35164 ssh2
+Mar  3 08:46:29 web01 sshd[1048]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  3 08:55:07 web01 sshd[1110]: Accepted password for alice from 10.0.4.35 port 34163 ssh2
+Mar  3 08:55:07 web01 sshd[1114]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  3 09:01:47 web01 sshd[1005]: Accepted publickey for bob from 10.0.4.35 port 35697 ssh2
+Mar  3 09:01:47 web01 sshd[1009]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  3 09:54:14 web01 sshd[1061]: Accepted password for nick from 10.0.7.10 port 40659 ssh2
+Mar  3 09:54:14 web01 sshd[1064]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  3 10:31:00 web01 sshd[1156]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  3 11:42:17 web01 sshd[1068]: Accepted publickey for nick from 10.0.4.35 port 40708 ssh2
+Mar  3 11:42:17 web01 sshd[1072]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  3 11:48:00 web01 sshd[1150]: pam_unix(sshd:session): session closed for user deploy
+Mar  3 11:56:00 web01 sshd[1158]: Server listening on 0.0.0.0 port 22.
+Mar  3 12:59:40 web01 sshd[1079]: Accepted publickey for jmartinez from 10.0.4.35 port 45010 ssh2
+Mar  3 12:59:40 web01 sshd[1080]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  3 13:07:18 web01 sshd[1134]: Accepted password for deploy from 10.0.4.35 port 62806 ssh2
+Mar  3 13:07:18 web01 sshd[1136]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  3 13:16:49 web01 sshd[1032]: Failed password for alice from 10.0.4.52 port 54898 ssh2
+Mar  3 13:17:09 web01 sshd[1037]: Accepted password for alice from 10.0.4.52 port 52541 ssh2
+Mar  3 13:17:09 web01 sshd[1040]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  3 13:25:17 web01 sshd[1086]: Accepted password for nick from 10.0.4.35 port 43934 ssh2
+Mar  3 13:25:17 web01 sshd[1090]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  3 14:56:58 web01 sshd[1096]: Accepted publickey for deploy from 10.0.4.35 port 47219 ssh2
+Mar  3 14:56:58 web01 sshd[1101]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  3 14:57:37 web01 sshd[1105]: Accepted publickey for deploy from 10.0.4.52 port 63392 ssh2
+Mar  3 14:57:37 web01 sshd[1106]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  3 16:26:14 web01 sshd[1027]: Accepted publickey for deploy from 10.0.4.52 port 40463 ssh2
+Mar  3 16:26:14 web01 sshd[1031]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  3 16:58:00 web01 sshd[1143]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  3 16:58:00 web01 sshd[1155]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  3 17:29:33 web01 sshd[1121]: Accepted publickey for bob from 10.0.4.21 port 47486 ssh2
+Mar  3 17:29:33 web01 sshd[1127]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  3 17:56:55 web01 sshd[1055]: Accepted publickey for bob from 10.0.4.35 port 44935 ssh2
+Mar  3 17:56:55 web01 sshd[1058]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  3 20:19:00 web01 sshd[1145]: pam_unix(sshd:session): session closed for user deploy
+Mar  3 23:31:00 web01 sshd[1166]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  4 08:05:59 web01 sshd[1240]: Accepted password for alice from 10.0.4.35 port 44008 ssh2
+Mar  4 08:05:59 web01 sshd[1244]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  4 08:10:24 web01 sshd[1248]: Accepted password for nick from 10.0.7.10 port 48694 ssh2
+Mar  4 08:10:24 web01 sshd[1254]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  4 08:13:44 web01 sshd[1197]: Failed password for nick from 10.0.4.52 port 45597 ssh2
+Mar  4 08:14:04 web01 sshd[1202]: Accepted password for nick from 10.0.4.52 port 44040 ssh2
+Mar  4 08:14:04 web01 sshd[1204]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  4 09:21:01 web01 sshd[1188]: Accepted publickey for jmartinez from 10.0.4.35 port 34652 ssh2
+Mar  4 09:21:01 web01 sshd[1194]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  4 10:04:38 web01 sshd[1281]: Accepted publickey for nick from 10.0.4.35 port 32604 ssh2
+Mar  4 10:04:38 web01 sshd[1282]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  4 10:08:42 web01 sshd[1171]: Accepted password for deploy from 10.0.4.35 port 43880 ssh2
+Mar  4 10:08:42 web01 sshd[1178]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  4 10:59:00 web01 sshd[1292]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  4 11:04:28 web01 sshd[1641]: Invalid user admin from 198.51.100.23 port 57627
+Mar  4 11:04:28 web01 sshd[1648]: Failed password for invalid user admin from 198.51.100.23 port 57627 ssh2
+Mar  4 11:05:13 web01 sshd[1649]: Invalid user test from 198.51.100.23 port 60822
+Mar  4 11:05:13 web01 sshd[1655]: Failed password for invalid user test from 198.51.100.23 port 60822 ssh2
+Mar  4 11:06:27 web01 sshd[1658]: Invalid user oracle from 198.51.100.23 port 33413
+Mar  4 11:06:27 web01 sshd[1660]: Failed password for invalid user oracle from 198.51.100.23 port 33413 ssh2
+Mar  4 11:07:48 web01 sshd[1667]: Invalid user postgres from 198.51.100.23 port 34496
+Mar  4 11:07:48 web01 sshd[1673]: Failed password for invalid user postgres from 198.51.100.23 port 34496 ssh2
+Mar  4 11:08:30 web01 sshd[1675]: Invalid user ubuntu from 198.51.100.23 port 32033
+Mar  4 11:08:30 web01 sshd[1677]: Failed password for invalid user ubuntu from 198.51.100.23 port 32033 ssh2
+Mar  4 11:09:11 web01 sshd[1679]: Invalid user guest from 198.51.100.23 port 39986
+Mar  4 11:09:11 web01 sshd[1681]: Failed password for invalid user guest from 198.51.100.23 port 39986 ssh2
+Mar  4 11:10:21 web01 sshd[1686]: Invalid user user from 198.51.100.23 port 37496
+Mar  4 11:10:21 web01 sshd[1688]: Failed password for invalid user user from 198.51.100.23 port 37496 ssh2
+Mar  4 11:11:30 web01 sshd[1695]: Invalid user ftp from 198.51.100.23 port 46793
+Mar  4 11:11:30 web01 sshd[1698]: Failed password for invalid user ftp from 198.51.100.23 port 46793 ssh2
+Mar  4 11:12:20 web01 sshd[1705]: Invalid user pi from 198.51.100.23 port 37506
+Mar  4 11:12:20 web01 sshd[1712]: Failed password for invalid user pi from 198.51.100.23 port 37506 ssh2
+Mar  4 11:13:10 web01 sshd[1713]: Invalid user support from 198.51.100.23 port 50384
+Mar  4 11:13:10 web01 sshd[1718]: Failed password for invalid user support from 198.51.100.23 port 50384 ssh2
+Mar  4 11:13:51 web01 sshd[1723]: Invalid user git from 198.51.100.23 port 50444
+Mar  4 11:13:51 web01 sshd[1729]: Failed password for invalid user git from 198.51.100.23 port 50444 ssh2
+Mar  4 11:14:55 web01 sshd[1735]: Invalid user mysql from 198.51.100.23 port 55995
+Mar  4 11:14:55 web01 sshd[1737]: Failed password for invalid user mysql from 198.51.100.23 port 55995 ssh2
+Mar  4 11:18:00 web01 sshd[1301]: pam_unix(sshd:session): session closed for user deploy
+Mar  4 11:45:19 web01 sshd[1180]: Accepted password for deploy from 10.0.4.52 port 37930 ssh2
+Mar  4 11:45:19 web01 sshd[1182]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  4 11:56:00 web01 sshd[1297]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  4 12:08:00 web01 sshd[1291]: Server listening on 0.0.0.0 port 22.
+Mar  4 12:29:15 web01 sshd[1228]: Accepted publickey for nick from 10.0.7.10 port 33315 ssh2
+Mar  4 12:29:15 web01 sshd[1233]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  4 13:51:55 web01 sshd[1220]: Accepted password for nick from 10.0.4.35 port 39186 ssh2
+Mar  4 13:51:55 web01 sshd[1222]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  4 14:22:27 web01 sshd[1212]: Accepted publickey for deploy from 10.0.7.10 port 36449 ssh2
+Mar  4 14:22:27 web01 sshd[1216]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  4 14:39:00 web01 sshd[1293]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  4 14:42:37 web01 sshd[1284]: Accepted publickey for jmartinez from 10.0.4.52 port 50590 ssh2
+Mar  4 14:42:37 web01 sshd[1287]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  4 16:03:27 web01 sshd[1270]: Failed password for bob from 10.0.4.21 port 61246 ssh2
+Mar  4 16:03:47 web01 sshd[1275]: Accepted publickey for bob from 10.0.4.21 port 33727 ssh2
+Mar  4 16:03:47 web01 sshd[1276]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  4 16:42:45 web01 sshd[1259]: Accepted publickey for deploy from 10.0.4.35 port 33832 ssh2
+Mar  4 16:42:45 web01 sshd[1265]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  4 17:13:00 web01 sshd[1295]: Server listening on 0.0.0.0 port 22.
+Mar  4 17:36:30 web01 sshd[1205]: Accepted publickey for alice from 10.0.7.10 port 36181 ssh2
+Mar  4 17:36:30 web01 sshd[1211]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  4 17:45:00 web01 sshd[1306]: Server listening on 0.0.0.0 port 22.
+Mar  4 20:33:00 web01 sshd[1312]: Received disconnect from 10.0.4.21 port 51022:11: disconnected by user
+Mar  4 23:41:04 web01 sshd[1738]: Failed password for deploy from 192.0.2.77 port 45915 ssh2
+Mar  4 23:41:13 web01 sshd[1745]: Failed password for deploy from 192.0.2.77 port 49764 ssh2
+Mar  4 23:41:22 web01 sshd[1752]: Failed password for deploy from 192.0.2.77 port 37933 ssh2
+Mar  4 23:41:30 web01 sshd[1755]: Failed password for deploy from 192.0.2.77 port 32691 ssh2
+Mar  4 23:41:38 web01 sshd[1761]: Failed password for deploy from 192.0.2.77 port 58074 ssh2
+Mar  4 23:41:44 web01 sshd[1766]: Failed password for deploy from 192.0.2.77 port 34519 ssh2
+Mar  4 23:41:53 web01 sshd[1767]: Failed password for deploy from 192.0.2.77 port 52362 ssh2
+Mar  4 23:42:00 web01 sshd[1768]: Failed password for deploy from 192.0.2.77 port 62125 ssh2
+Mar  4 23:42:07 web01 sshd[1774]: Failed password for deploy from 192.0.2.77 port 53736 ssh2
+Mar  4 23:42:14 web01 sshd[1778]: Failed password for deploy from 192.0.2.77 port 40026 ssh2
+Mar  4 23:42:19 web01 sshd[1784]: Failed password for deploy from 192.0.2.77 port 64193 ssh2
+Mar  4 23:42:25 web01 sshd[1788]: Failed password for deploy from 192.0.2.77 port 61686 ssh2
+Mar  4 23:42:32 web01 sshd[1791]: Failed password for deploy from 192.0.2.77 port 47589 ssh2
+Mar  4 23:42:37 web01 sshd[1794]: Failed password for deploy from 192.0.2.77 port 35679 ssh2
+Mar  4 23:42:44 web01 sshd[1801]: Failed password for deploy from 192.0.2.77 port 45981 ssh2
+Mar  4 23:42:51 web01 sshd[1804]: Failed password for deploy from 192.0.2.77 port 54837 ssh2
+Mar  4 23:42:55 web01 sshd[1811]: Failed password for deploy from 192.0.2.77 port 62394 ssh2
+Mar  4 23:43:01 web01 sshd[1815]: Failed password for deploy from 192.0.2.77 port 41917 ssh2
+Mar  4 23:43:07 web01 sshd[1818]: Accepted password for deploy from 192.0.2.77 port 43901 ssh2
+Mar  4 23:43:07 web01 sshd[1825]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  5 00:19:00 web01 sshd[1469]: Server listening on 0.0.0.0 port 22.
+Mar  5 02:18:00 web01 sshd[1485]: Server listening on 0.0.0.0 port 22.
+Mar  5 03:27:00 web01 sshd[1897]: Accepted publickey for alice from 10.0.4.52 port 64794 ssh2
+Mar  5 03:27:00 web01 sshd[1901]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  5 04:50:04 web01 sshd[1828]: Invalid user admin from 203.0.113.200 port 52304
+Mar  5 04:50:04 web01 sshd[1833]: Failed password for invalid user admin from 203.0.113.200 port 52304 ssh2
+Mar  5 04:50:08 web01 sshd[1838]: Invalid user administrator from 203.0.113.200 port 30665
+Mar  5 04:50:08 web01 sshd[1840]: Failed password for invalid user administrator from 203.0.113.200 port 30665 ssh2
+Mar  5 04:50:10 web01 sshd[1846]: Invalid user test1 from 203.0.113.200 port 45817
+Mar  5 04:50:10 web01 sshd[1850]: Failed password for invalid user test1 from 203.0.113.200 port 45817 ssh2
+Mar  5 04:50:15 web01 sshd[1856]: Invalid user backup from 203.0.113.200 port 45749
+Mar  5 04:50:15 web01 sshd[1860]: Failed password for invalid user backup from 203.0.113.200 port 45749 ssh2
+Mar  5 04:50:20 web01 sshd[1867]: Invalid user jenkins from 203.0.113.200 port 59371
+Mar  5 04:50:20 web01 sshd[1868]: Failed password for invalid user jenkins from 203.0.113.200 port 59371 ssh2
+Mar  5 04:50:22 web01 sshd[1870]: Invalid user hadoop from 203.0.113.200 port 49283
+Mar  5 04:50:22 web01 sshd[1874]: Failed password for invalid user hadoop from 203.0.113.200 port 49283 ssh2
+Mar  5 04:50:25 web01 sshd[1880]: Invalid user webmaster from 203.0.113.200 port 50067
+Mar  5 04:50:25 web01 sshd[1885]: Failed password for invalid user webmaster from 203.0.113.200 port 50067 ssh2
+Mar  5 08:05:20 web01 sshd[1332]: Failed password for deploy from 10.0.4.52 port 51859 ssh2
+Mar  5 08:05:40 web01 sshd[1334]: Accepted publickey for deploy from 10.0.4.52 port 47167 ssh2
+Mar  5 08:05:40 web01 sshd[1340]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  5 09:12:00 web01 sshd[1889]: Accepted password for root from 10.0.7.10 port 54184 ssh2
+Mar  5 09:12:00 web01 sshd[1894]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Mar  5 09:46:57 web01 sshd[1450]: Accepted password for bob from 10.0.4.52 port 56371 ssh2
+Mar  5 09:46:57 web01 sshd[1453]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  5 10:27:08 web01 sshd[1357]: Accepted publickey for nick from 10.0.4.52 port 53449 ssh2
+Mar  5 10:27:08 web01 sshd[1363]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  5 10:37:16 web01 sshd[1414]: Accepted password for nick from 10.0.4.21 port 50557 ssh2
+Mar  5 10:37:16 web01 sshd[1419]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  5 10:56:26 web01 sshd[1379]: Accepted password for nick from 10.0.4.35 port 56982 ssh2
+Mar  5 10:56:26 web01 sshd[1385]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  5 11:17:10 web01 sshd[1387]: Accepted password for nick from 10.0.7.10 port 44577 ssh2
+Mar  5 11:17:10 web01 sshd[1394]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  5 11:42:06 web01 sshd[1370]: Accepted publickey for bob from 10.0.7.10 port 45514 ssh2
+Mar  5 11:42:06 web01 sshd[1372]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  5 12:22:41 web01 sshd[1407]: Accepted password for jmartinez from 10.0.7.10 port 31808 ssh2
+Mar  5 12:22:41 web01 sshd[1410]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  5 12:59:42 web01 sshd[1315]: Accepted publickey for nick from 10.0.4.35 port 40187 ssh2
+Mar  5 12:59:42 web01 sshd[1318]: pam_unix(sshd:session): session opened for user nick by (uid=0)
+Mar  5 13:50:00 web01 sshd[1473]: Server listening on 0.0.0.0 port 22.
+Mar  5 14:28:00 web01 sshd[1478]: pam_unix(sshd:session): session closed for user deploy
+Mar  5 15:21:59 web01 sshd[1398]: Failed password for alice from 10.0.4.35 port 42656 ssh2
+Mar  5 15:22:19 web01 sshd[1405]: Accepted password for alice from 10.0.4.35 port 48258 ssh2
+Mar  5 15:22:19 web01 sshd[1406]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  5 15:35:25 web01 sshd[1345]: Failed password for deploy from 10.0.4.21 port 39768 ssh2
+Mar  5 15:35:45 web01 sshd[1350]: Accepted publickey for deploy from 10.0.4.21 port 54196 ssh2
+Mar  5 15:35:45 web01 sshd[1355]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Mar  5 15:50:00 web01 sshd[1484]: pam_unix(sshd:session): session closed for user deploy
+Mar  5 16:07:24 web01 sshd[1424]: Accepted password for jmartinez from 10.0.4.35 port 30110 ssh2
+Mar  5 16:07:24 web01 sshd[1431]: pam_unix(sshd:session): session opened for user jmartinez by (uid=0)
+Mar  5 16:43:46 web01 sshd[1437]: Accepted password for alice from 10.0.4.52 port 50572 ssh2
+Mar  5 16:43:46 web01 sshd[1444]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Mar  5 17:08:00 web01 sshd[1457]: pam_unix(sshd:session): session closed for user deploy
+Mar  5 17:13:45 web01 sshd[1322]: Accepted password for bob from 10.0.4.35 port 63122 ssh2
+Mar  5 17:13:45 web01 sshd[1325]: pam_unix(sshd:session): session opened for user bob by (uid=0)
+Mar  5 18:19:00 web01 sshd[1467]: Connection closed by 10.0.4.35 port 50211 [preauth]
+Mar  5 21:24:00 web01 sshd[1462]: pam_unix(sshd:session): session closed for user deploy
